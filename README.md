@@ -6,7 +6,7 @@ Universal SteamCMD installer script (bash) for POSIX operating systems with supp
 
 #### 1. Download the install script, or clone this repository
    ```sh
-   wget https://raw.githubusercontent.com/DJStompZone/steamcmd-universal-installer/main/install.sh
+   wget https://raw.githubusercontent.com/MooMooVoid/MooTonix-Installer/main/install.sh
    ```
 
    Or
@@ -20,3 +20,6 @@ Universal SteamCMD installer script (bash) for POSIX operating systems with supp
    ```sh
    bash install.sh
    ```
+
+
+
